@@ -2,17 +2,6 @@
 
 Bienvenue dans la documentation complète de **GameLife**, l'application **React Native** qui transforme votre vie quotidienne en **jeu de rôle** !
 
-## 🌟 Qu'est-ce que GameLife ?
-
-GameLife est une application mobile innovante qui gamifie votre productivité personnelle. Elle permet aux utilisateurs de :
-
-- **🎯 Suivre leurs activités** et gagner de l'expérience
-- **🛡️ Développer des compétences** dans différents domaines de la vie
-- **⚔️ Accomplir des quêtes** et missions personnalisées
-- **🏆 Débloquer des achievements** et récompenses
-- **👥 Interagir en multijoueur** avec d'autres utilisateurs
-- **🎨 Personnaliser leur avatar** et explorer le shop in-app
-
 ## 🎮 Fonctionnalités Principales
 
 ### 🏆 Système de Gamification
