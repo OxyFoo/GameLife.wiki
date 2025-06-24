@@ -40,11 +40,19 @@ npm start
 Ensuite, dans un autre terminal, lancez l'application sur la plateforme de votre choix :
 
 ```bash
+npm run android
+```
+
+ou
+
+```bash
 npm run ios
 ```
-ou
-```bash
-npm run android
+
+Sous macOS si la commande `npm run ios` échoue, essayez de build l'application directement via xcode, en ouvrant l'application avec `open`:
+
+```
+open ios/GameLife.xcworkspace
 ```
 
 ### 5. [Optionnel] Nettoyer le projet
