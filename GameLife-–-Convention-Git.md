@@ -1,5 +1,3 @@
-# GameLife – Convention Git
-
 ## 🌿 Branches
 
 Travaillez toujours à partir de `dev`.
