@@ -1,5 +1,3 @@
-# GameLife - Guide d'installation
-
 ## 🚀 Installation détaillée
 
 ### 1. Cloner et installer
