@@ -1,4 +1,4 @@
-# 📋 Résumé des règles de base
+## 📋 Résumé des règles de base
 - Syntaxe
   - ✅ **Longueur**: 100-200 lignes max par fichier
   - ✅ **Imports**: Par blocs séparés par une ligne vide, par ordre d'importance puis par longueur
@@ -18,7 +18,7 @@
   - ✅ **Variables privées de classe**: #camelCase (#userData, #loadData) ou via JSDoc (`@private`)
   - ✅ **Constantes**: SCREAMING_SNAKE_CASE (MAX_RETRY_COUNT) en début de fichier
 
-# 📁 Structure de fichier recommandée
+## 📁 Structure de fichier recommandée
 
 Structure adoptée pour la majorité des composants, widget et pages de l'application :
 
@@ -30,7 +30,7 @@ MyComponent/
 └── Components/     # Sous-composants spécifiques (éventuellement)
 ```
 
-# ✅ Exemple simplifié de conformité
+## ✅ Exemple simplifié de conformité
 
 ```javascript
 import * as React from 'react';
@@ -72,7 +72,7 @@ class MyComponent extends React.Component {
 <details>
 <summary>Exemple complet de conformité</summary>
 
-### 🧾 Exemple complet
+## 🧾 Exemple complet
 
 ```javascript
 // 1er bloc - DÉPENDANCES EXTERNES - React, React Native, puis autres libs
