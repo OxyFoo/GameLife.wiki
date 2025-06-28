@@ -1,8 +1,6 @@
-# GameLife - NPM Commandes
-
 ## 🛠️ Outils de développement
 
-### Scripts npm utiles
+Scripts npm utiles
 
 ```bash
 npm run start         # Démarrer Metro
