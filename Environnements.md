@@ -1,6 +1,4 @@
-# GameLife - Environments
-
-## Application
+## Application (.env)
 
 | Variable | Description | Values | Nécessaire |
 | --- | --- |:---:|:---:|
