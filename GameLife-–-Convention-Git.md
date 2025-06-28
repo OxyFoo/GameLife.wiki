@@ -11,7 +11,7 @@ Branche protégées : `dev`, `test`, `prod`
 - Flux normal : feature → dev → [test] → prod
 - Urgence : hotfix → prod (+ merge vers dev)
 
-## ✅ Commits – Format recommandé (Conventional Commits)
+## ✅ Commits (Conventional Commits)
 
 Format : `type(scope): message`
 
